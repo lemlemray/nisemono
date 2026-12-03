@@ -929,7 +929,7 @@ $('btn-solo').addEventListener('click', ()=>{
 });
 $('btn-demo').addEventListener('click', ()=>{
   const ex1 = { lines:['ブランドの','バッグ抱えて','得意顔'], yomi:'ぶらんどの ばっぐかかえて とくいがお' };
-  const ex2 = { lines:['春の風','気持ちがいいな','今日も晴れ'], yomi:'' };
+  const ex2 = { lines:['春の風','気持ちがいいな','今日も晴れ'], yomi:'はるのかぜ きもちがいいな きょうもはれ' };
   $('demo-cards').innerHTML =
     '<div class="card"><div class="note"><b>味わい深い例</b> ― 見栄（ブランド）と暮らしの細部（バッグ・得意顔）の落差から、背伸びと恥ずかしさが類推できる。</div></div>' +
     poemBlock('例', ex1.lines, scoreSenryu(ex1.lines, ex1.yomi), null, 0) +
